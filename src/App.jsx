@@ -895,6 +895,7 @@ function App() {
     'safety.mmrc@mmrcl.com',
     'sumit.verma@nyatigroup.com',
     'vinod.nemade@nyatigroup.com',
+    'aupadhyay@fpindia.com',
     'nyatigroup1997@gmail.com',
     'sv0572001@gmail.com',
     'necpl@pmis.com',
@@ -913,7 +914,8 @@ function App() {
     'quality_pmc',
     'safety_pmc',
     'safety_mmrcl',
-    'vinod.nemade'
+    'vinod.nemade',
+    'aupadhyay'
   ];
 
   const isEmailAuthorizedForRegistration = (emailOrUserId) => {
@@ -5549,6 +5551,8 @@ function App() {
     'vinod.nemade@nyatigroup.com': 'vinod.nemade',
     'vinod.nemade': 'vinod.nemade',
     'vinod nemade': 'vinod.nemade',
+    'aupadhyay@fpindia.com': 'AUpadhyay',
+    'aupadhyay': 'AUpadhyay',
   };
 
   const formatUploaderName = (item) => {
